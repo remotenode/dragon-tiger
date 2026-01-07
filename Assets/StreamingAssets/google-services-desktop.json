@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701464837158",
+    "project_id": "dragon-tiger-e4c60",
+    "storage_bucket": "dragon-tiger-e4c60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701464837158:android:62a08903e2f6f72877bae7",
+        "android_client_info": {
+          "package_name": "com.PlayMaxSolutions.DragonTiger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrVMwWgTI0QGgZZKL_8eTF7A_DYKzyNrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

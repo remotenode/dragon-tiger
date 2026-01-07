@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b51c43c556fd4c43ac6c2631d30907f, type: 3}
+  m_Name: FR
+  m_EditorClassIdentifier: 
+  language: 0
+  entries:
+  - key: balance
+    value: Solde
+  - key: manual
+    value: Manuel
+  - key: auto
+    value: Auto
+  - key: bet_amount
+    value: Montant de mise
+  - key: risk
+    value: Risque
+  - key: rows
+    value: Lignes
+  - key: number_of_bets
+    value: Nombre de mises
+  - key: bet
+    value: Pari
+  - key: stop
+    value: "Arr\xEAter"
+  - key: allow_notifications
+    value: Autoriser les notifications
+  - key: about_notifications
+    value: concernant les bonus et les promos
+  - key: stay_tuned
+    value: 'Restez informé des offres
+
+      de notre application'
+  - key: skip
+    value: Ignorer
+  - key: confirm
+    value: Confirmer

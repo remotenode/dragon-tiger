@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b51c43c556fd4c43ac6c2631d30907f, type: 3}
+  m_Name: PT
+  m_EditorClassIdentifier: 
+  language: 0
+  entries:
+  - key: balance
+    value: Saldo
+  - key: manual
+    value: Manual
+  - key: auto
+    value: "Autom\xE1tico"
+  - key: bet_amount
+    value: Valor da aposta
+  - key: risk
+    value: Risco
+  - key: rows
+    value: Linhas
+  - key: number_of_bets
+    value: "N\xFAmero de apostas"
+  - key: bet
+    value: Aposta
+  - key: stop
+    value: Parar
+  - key: allow_notifications
+    value: Permitir notificações
+  - key: about_notifications
+    value: sobre bônus e promoções
+  - key: stay_tuned
+    value: 'Fique por dentro das ofertas
+
+      do nosso app'
+  - key: skip
+    value: Pular
+  - key: confirm
+    value: Confirmar
